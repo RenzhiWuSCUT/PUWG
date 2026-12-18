@@ -1,0 +1,5 @@
+Synthetic,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused,unused
+Era,field1,field2,field3,field4,field5,field6,field7,field8,field9,field10,field11,field12,field13,field14,field15,field16,field17,field18,field19,field20
+pre80,0,0,0,0,1000,0,0,0,0,0,50,7,10,1,30,0,0.6,0,0,0.4
+pst80,0,0,0,0,1000,0,0,0,0,0,50,7,10,1,30,0,0.6,0,0,0.4
+new,0,0,0,0,1000,0,0,0,0,0,50,7,10,1,30,0,0.6,0,0,0.4

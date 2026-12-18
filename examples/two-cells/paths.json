@@ -1,0 +1,10 @@
+{
+  "Pixel Parameters Path": "examples/two-cells/pixels.csv",
+  "Global Parameters Path": "examples/two-cells/global.csv",
+  "DOE Reference Path": "examples/two-cells/synthetic",
+  "Traffic Config Path": "examples/two-cells/traffic.csv",
+  "DEFAULT_EX_COEFF": 0.3,
+  "FORCED_U_FRICTION": 0.5,
+  "RATIO_EFF_ENERGY": 1.0,
+  "Use Synthetic Building": true
+}

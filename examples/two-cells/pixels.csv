@@ -1,0 +1,25 @@
+Variable,open,compact
+heightBld,8,18
+coverBld,0.2,0.36
+buildingsConfigInput,"(('Low', 'pst80', 1.0, 1.0, 1.0, 0),)","(('HighS', 'pst80', 1.0, 1.0, 1.0, 0),)"
+ratioHW,0.4,1.0
+coverGrass,0.25,0.12
+coverTree,0.15,0.08
+zone,"('2A',)","('2A',)"
+waterFrac,0.03,0.02
+heightTree,6,7
+waterdeep,3,3
+LAI,2.5,1.8
+height_avg_obstacle_rural,0.1,0.1
+street_orientation,45,90
+Q_total_occ,100,100
+fQ_lat_occ,0.3,0.3
+fQrad_occ,0.2,0.2
+fQrad_equip,0.5,0.5
+fQrad_light,0.7,0.7
+albedo_road,0.1,0.1
+thickness_road,0.5,0.5
+cond_thermal_road,1,1
+cVolumn_road,1600000,1600000
+albedo_veg,0.25,0.25
+Q_sen_anth,10,18

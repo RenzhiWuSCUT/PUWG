@@ -1,0 +1,13 @@
+/build*/
+/resources/buildings/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+__pycache__/
+PUWG Output Dir/

@@ -1,0 +1,6 @@
+Synthetic,Building,Example,pre80,pst80,new
+Variable,description,unit,1,2,3
+area,Floor,m2,1000,1000,1000
+levels,Count,n,3,3,3
+glazing,Windows,fraction,0.25,0.25,0.25
+height,Ceiling,m,3,3,3
