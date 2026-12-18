@@ -74,7 +74,7 @@ Please cite the study relevant to your use of PUWG. [Download both BibTeX record
 
 ### 1 · Guangzhou 广州 — model development and validation 模型开发与验证
 
-**Renzhi Wu（吴任之）, Genyu Xu（许亘昱）**, Shuang Liu, Xiaoshan Fang, Shuyan Zhu, Xue Zhong, Junsong Wang, Huiwang Peng, Robert Brown, Qinglin Meng. [PUWG-based workflow for rapid, evidence-based urban thermal assessment: A case study of central Guangzhou, China](https://doi.org/10.1016/j.scs.2026.107635). *Sustainable Cities and Society*, **148** (2026), 107635. DOI [10.1016/j.scs.2026.107635](https://doi.org/10.1016/j.scs.2026.107635).
+Renzhi Wu, Genyu Xu, Shuang Liu, Xiaoshan Fang, Shuyan Zhu, Xue Zhong, Junsong Wang, Huiwang Peng, Robert Brown, Qinglin Meng. [PUWG-based workflow for rapid, evidence-based urban thermal assessment: A case study of central Guangzhou, China](https://doi.org/10.1016/j.scs.2026.107635). *Sustainable Cities and Society*, **148** (2026), 107635. DOI [10.1016/j.scs.2026.107635](https://doi.org/10.1016/j.scs.2026.107635).
 
 ![Simulation time and GPU memory · 模拟耗时与显存](docs/figures/performance.png)
 
@@ -82,7 +82,7 @@ Please cite the study relevant to your use of PUWG. [Download both BibTeX record
 
 ### 2 · Kunming 昆明 — morphology and future climates 城市形态与未来气候
 
-**Genyu Xu（许亘昱）**, Yongjun Ji, Yexuan Zhao, Yanzhe Wang, Jingfan Hu, Hongshuo Pan, Zhaoji Wu, Jinglei Li, Lingye Yao, Hao Li, Jian Xu, Ruiqu Ma, Wenlei Ding, Yaoning Yang, **Renzhi Wu（吴任之）**. [Divergent heat, comfort, and cooling-demand responses to urban morphology in a warming highland metropolis: A PUWG-based assessment](https://doi.org/10.1016/j.buildenv.2026.115442). *Building and Environment*, **307** (2027), 115442. Online 17 October 2026 · 2026 年 10 月 17 日在线发表。DOI [10.1016/j.buildenv.2026.115442](https://doi.org/10.1016/j.buildenv.2026.115442).
+Genyu Xu, Yongjun Ji, Yexuan Zhao, Yanzhe Wang, Jingfan Hu, Hongshuo Pan, Zhaoji Wu, Jinglei Li, Lingye Yao, Hao Li, Jian Xu, Ruiqu Ma, Wenlei Ding, Yaoning Yang, Renzhi Wu. [Divergent heat, comfort, and cooling-demand responses to urban morphology in a warming highland metropolis: A PUWG-based assessment](https://doi.org/10.1016/j.buildenv.2026.115442). *Building and Environment*, **307** (2027), 115442. Online 17 October 2026 · 2026 年 10 月 17 日在线发表。DOI [10.1016/j.buildenv.2026.115442](https://doi.org/10.1016/j.buildenv.2026.115442).
 
 ![Kunming block-level study from climate forcing to thermal and energy outcomes · 昆明街区尺度研究流程](docs/figures/kunming-workflow.png)
 
