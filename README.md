@@ -68,9 +68,9 @@ Start with [paths.json](examples/two-cells/paths.json). Relative paths in both J
 <a id="papers"></a>
 ## Papers and citation · 论文与引用
 
-Please cite the study relevant to your use of PUWG. [Download both BibTeX records](references.bib) with complete author lists.
+If you use the PUWG code in your research, we recommend citing both papers below. The first describes the development and validation of PUWG in Guangzhou. The second applies PUWG to assess heat, outdoor thermal comfort and building cooling demand at the block scale in Kunming. [Download both BibTeX records](references.bib) with complete author lists.
 
-使用 PUWG 开展研究时，请引用相关论文。[两篇论文的 BibTeX](references.bib) 包含完整作者名单。
+如果您在研究中使用了 PUWG 代码，建议同时引用以下两篇论文。第一篇以广州为例，介绍 PUWG 的开发与验证。第二篇以昆明为例，应用 PUWG 在街区尺度评估气温、室外热舒适和建筑制冷需求。[两篇论文的 BibTeX](references.bib) 包含完整作者名单。
 
 ### 1 · Guangzhou 广州 — model development and validation 模型开发与验证
 
